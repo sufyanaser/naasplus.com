@@ -715,3 +715,121 @@ input[type=search]:hover{box-shadow:var(--shadow-md);border-color:var(--royal)}
     transform:none!important;
   }
 }
+
+/* ============================================================
+   NEWS CARDS — NNS-V0 carousel style (page 99:1333
+   «NNS Carousel · طالباني والنفط», read live from Figma):
+   photo full-bleed on top with deep-navy scrim, paper-gradient
+   card panel (#EDEDED → white) with large rounded corners,
+   kicker row = red dot + red bold label (no pill), ink
+   headline, soft-ink summary, hairline footer divider with a
+   coloured segment, gray source/date + handle.
+   Geometry, hover-on-every-clickable and Alexandria unchanged.
+   ============================================================ */
+:root{--card-grad:linear-gradient(180deg,#EDEDED 0%,#FFFFFF 46%);--source:#5C6678}
+
+/* card shell: gradient panel, photo clipped to the rounded top */
+.card,.latest-wide,.side-story:not(.side-horizontal):not(.side-text):not(.side-program){
+  background:var(--card-grad);border-radius:20px;overflow:hidden;padding:0;
+}
+.card>a,.latest-wide>a{display:flex;flex-direction:column;height:100%}
+.card .media,.latest-wide .media,
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) .media{
+  border-radius:0;margin:0;position:relative;flex:none;
+}
+/* photo scrim, as in the carousel frames */
+.card .media:after,.latest-wide .media:after,.side-story .media:after,
+.hero-main .media:after,.feat .media:after{
+  content:"";position:absolute;inset-inline:0;bottom:0;height:46%;
+  background:linear-gradient(180deg,transparent,rgba(15,20,49,.30));
+  pointer-events:none;
+}
+/* text stack inset like the carousel's 920/1080 measure */
+.card .kicker,.card h3,.card .meta,
+.latest-wide .kicker,.latest-wide h3,.latest-wide .meta,
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) .kicker,
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) h3,
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) .meta{
+  margin-inline:18px;
+}
+.card .kicker,.latest-wide .kicker,
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) .kicker{margin-top:16px}
+.card h3,.latest-wide h3{margin-top:7px}
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) h3{margin-top:7px}
+.card .meta,.latest-wide .meta,
+.side-story:not(.side-horizontal):not(.side-text):not(.side-program) .meta{margin-bottom:16px}
+.card .meta{margin-top:auto}
+/* platform cards on the live page keep their inset panel */
+a.card{padding:12px 12px 16px}
+a.card h3{margin-inline:0}
+
+/* kicker row: red dot + red bold label, pill removed inside cards */
+.card .kicker,.side-story .kicker,.hero-caption .kicker,
+.feat-text .kicker,.latest-wide .kicker,.prog .prog-tag{
+  background:transparent;border:0;box-shadow:none;padding:0;
+  color:var(--red);font-size:13px;font-weight:800;gap:8px;
+}
+.card .kicker:before,.side-story .kicker:before,.hero-caption .kicker:before,
+.feat-text .kicker:before,.latest-wide .kicker:before,.prog .prog-tag:before{
+  width:8px;height:8px;background:var(--red);
+}
+.prog{background:var(--card-grad);border-radius:20px}
+
+/* headline ink, summary soft ink (carousel body is ink, not gray) */
+.card h3,.side-story h3,.latest-wide h3,.hero-main h1,.feat-text h3,.prog h3{color:var(--ink)}
+.hero-summary,.feat-text p,.side-text p,.prog p{color:#2B313C}
+
+/* hero + featured: photo top, gradient panel overlapping its foot */
+.hero-main .media{border-radius:22px;position:relative}
+.hero-caption{
+  background:var(--card-grad);border-radius:22px;
+  margin-top:-30px;margin-inline:14px;position:relative;z-index:1;
+  padding:20px 22px;
+}
+.feat .media{border-radius:20px;position:relative}
+.feat-text{background:var(--card-grad);border-radius:20px;padding:22px 24px}
+
+/* footer: hairline divider, coloured segment, gray date + handle */
+.card .meta,.side-story .meta,.latest-wide .meta,.hero-main .meta,.feat-text .meta{
+  position:relative;border-top:1px solid var(--line);
+  padding-top:11px;color:var(--source);
+}
+.card .meta,.side-story .meta,.latest-wide .meta{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.card .meta:before,.side-story .meta:before,.latest-wide .meta:before,
+.hero-main .meta:before,.feat-text .meta:before{
+  content:"";position:absolute;top:-1px;inset-inline-start:0;
+  width:46px;height:2px;border-radius:999px;
+  background:linear-gradient(90deg,var(--red),var(--royal));
+}
+.card .meta:after,.side-story .meta:after,.latest-wide .meta:after{
+  content:"@naasplus";direction:ltr;unicode-bidi:isolate;
+  color:var(--source);font-weight:600;flex:none;
+}
+.hero-main .meta,.feat-text .meta{margin-top:14px}
+
+/* horizontal / text / programme side cards: same gradient panel */
+.side-horizontal,.side-text,.side-program{background:var(--card-grad);border-radius:20px}
+.side-horizontal .media,.thumb-story .media,.rank .media{border-radius:12px;position:relative}
+.thumb-story .media:after,.rank .media:after{
+  content:"";position:absolute;inset-inline:0;bottom:0;height:46%;
+  background:linear-gradient(180deg,transparent,rgba(15,20,49,.26));
+  pointer-events:none;
+}
+.rank li{background:var(--card-grad);border-radius:18px}
+
+@media(max-width:520px){
+  .card .kicker,.card h3,.card .meta{margin-inline:13px}
+  .card .kicker{margin-top:12px}
+  .card .meta{margin-bottom:13px}
+  .hero-caption{margin-inline:8px;padding:16px 18px}
+  .feat-text{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  .card,.side-story,.latest-wide{transition:none!important}
+}
+.card h3{margin-bottom:14px}
+.side-story .meta,.latest-wide .meta{margin-top:14px}
+.latest-wide{border:1px solid rgba(227,224,218,.9);box-shadow:var(--shadow-sm)}
+.latest-wide:hover,.latest-wide:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
