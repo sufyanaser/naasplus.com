@@ -3,7 +3,7 @@
 var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* burger */
 var burger=document.querySelector(".burger"),nav=document.querySelector("nav");
-if(burger&&nav)burger.addEventListener("click",function(){nav.classList.toggle("open")});
+if(burger&&nav)burger.addEventListener("click",function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
 /* progress bar + header shadow + toTop */
 var bar=document.createElement("div");bar.id="progress";document.body.appendChild(bar);
 var top=document.createElement("button");top.id="toTop";top.setAttribute("aria-label","العودة للأعلى");top.textContent="↑";document.body.appendChild(top);

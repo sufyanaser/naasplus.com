@@ -226,3 +226,12 @@ section.sec:has(.reels) .more{background:transparent;color:#fff;border-color:var
 .skeleton{background:#E8E8E6;border-radius:4px;min-height:160px}
 footer .cols{grid-template-columns:2fr 1fr 1fr 1fr}
 @media(max-width:900px){footer .cols{grid-template-columns:1fr}}
+
+/* NAS+ web design skill pass */
+:root{--blue:#1677E8}
+.skip{position:absolute;inset-inline-start:16px;top:-64px;z-index:200;background:var(--navy);color:#fff;padding:12px 20px;border-radius:4px;transition:top .2s var(--ease)}
+.skip:focus{top:12px}
+.sec-head a,.more{color:var(--blue)}
+.kicker{color:var(--red)}
+footer .cols a{display:block;padding-block:6px;min-height:44px}
+@media (max-width:480px){.hero h1{font-size:clamp(1.5rem,7vw,1.9rem)}}
