@@ -244,3 +244,11 @@ footer .cols a{display:block;padding-block:6px;min-height:44px}
 .card img,.hero-main img,.reel img{object-fit:cover}
 img{image-rendering:auto}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+
+/* red-team fixes */
+.livedot{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 2s ease-in-out infinite;flex:none}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ticker-pause{flex:none;margin-inline-start:auto;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:4px;min-height:36px;padding-inline:10px;font:inherit;font-size:.8125rem;cursor:pointer;z-index:2}
+.ticker:focus-within .track,.ticker.paused .track{animation-play-state:paused}
+.reel .platform{position:absolute;top:var(--s2);inset-inline-start:var(--s2);z-index:2;background:rgba(0,0,0,.8);color:#fff;font-size:.75rem;font-weight:700;padding:4px 8px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){.livedot{animation:none}}
