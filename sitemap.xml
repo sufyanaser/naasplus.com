@@ -1,23 +1,80 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://naasplus.com/about.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
-  <url><loc>https://naasplus.com/article-airport.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-akashat.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-baghdad-basra.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-border.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-fallujah.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-generators.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-industry.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/article-owaisat.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
-  <url><loc>https://naasplus.com/contact.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
   <url><loc>https://naasplus.com/</loc><lastmod>2026-12-22</lastmod><priority>1.0</priority></url>
+  <url><loc>https://naasplus.com/archive.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://naasplus.com/live.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://naasplus.com/about.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
+  <url><loc>https://naasplus.com/contact.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
   <url><loc>https://naasplus.com/privacy.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
   <url><loc>https://naasplus.com/search.html</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
   <url><loc>https://naasplus.com/section-anbar.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
-  <url><loc>https://naasplus.com/section-culture.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
-  <url><loc>https://naasplus.com/section-economy.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://naasplus.com/section-iraq.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://naasplus.com/section-economy.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://naasplus.com/section-sport.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://naasplus.com/section-world.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://naasplus.com/section-culture.html</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://naasplus.com/article-basra-oil-smuggling-arrests.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-basra-tanker-attack.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-kuwait-air-defence.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-airport.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-owaisat-first-return.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-saqlawiyah-file.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-dhiqar-vehicle-investigation.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-baghdad-gathering.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-brent-oil-close.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-owaisat.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-fallujah.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-baghdad-basra.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-haditha-explosives.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-border-ops-room.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-jurf-registration.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-heavy-machinery-project.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-syria-terror-law.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-jazan-port-attack.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-border.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-industry.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-ramadi-house-fire.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-akashat-return-procedures.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-budget-2027-delay.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-iranian-gas-electricity.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-akashat.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-generators.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-cts-drones-baghdad.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-zaidi-jurf-entry.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-akashat-qaim-departure.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-football-academy-baghdad.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-hormuz-tankers.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-oil-fields-term-sheets.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-iraq-youth-iran-friendlies.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-iran-economic-war-council.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-anbar-captagon-balloons.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-brigades-dissolved.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-iraq-super-cup.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-kirkuk-culture-festival.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-sulaymaniyah-carnival.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-euphrates-ramadi-flood.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-wata-return.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-akashat-registration.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-ukraine-truces.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-qatar-budget-2027.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-gaza-cold-deaths.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-eisenkot-government.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-zaidi-corruption-pledge.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-saladin-wheat-plan.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-erbil-calligraphy.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-fed-rate-hike.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-kubaisa-water.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-cabinet-displacement-fund.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-basra-black-oil.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-baghdad-human-rights-festival.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-fallujah-journalist.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-anbar-compensation.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-oil-pipelines-syria-turkey.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-bzeibiz-census.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-zawraa-erbil-league.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-baghdad-erbil-deal.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-anbar-officers-loans.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-arnold-iraq-future.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-anbar-culture-festival.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
+  <url><loc>https://naasplus.com/article-syria-currency.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
 </urlset>

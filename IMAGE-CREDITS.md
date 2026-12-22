@@ -57,3 +57,29 @@
 - المصوّر/المالك: Vyacheslav Argenberg
 - الترخيص: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
 - الأبعاد الأصلية: 3072×2048
+
+## صور أرشيف كانون الأول 2026
+
+- baghdad.jpg — خارطة توضيحية بأسلوب ناس+ الموحد — إعداد ناس+
+- basra-port.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Official U.S. Navy photo by Mass Communications Specialist 2nd Class Lenny M. Fr، Public domain
+- damascus.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Vyacheslav Argenberg، CC BY 4.0
+- desert-road.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Pravit، Public domain
+- doha.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Zairon، CC BY 4.0
+- fallujah-city.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، U.S. Navy photo by Photographer&#x27;s Mate 3rd Class John P. Curtis، Public domain
+- fed.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Joe Mabel، CC BY-SA 3.0
+- football-training.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Jonathan Hutchins، CC BY-SA 2.0
+- haditha.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، NASA/Kjell Lindgren، Public domain
+- highway-desert.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Pravit، Public domain
+- jerusalem.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Yazan Jwailes، CC BY-SA 4.0
+- kirkuk.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Chad.r.hill at English Wikipedia، Public domain
+- machinery.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Matthew T Rader، CC BY-SA 4.0
+- mountains-border.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Khoshhat، CC BY-SA 4.0
+- pipeline.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Jason Woodhead، CC BY 2.0
+- powerlines.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Matthew T Rader، CC BY-SA 4.0
+- pumpjack.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Arne Hückelheim، CC BY-SA 3.0
+- ramadi.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Cpl. Jeremy M. Giacomino, USMC، Public domain
+- stadium.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Florstein (Telegram:WikiPhoto.Space)، CC BY-SA 4.0
+- sulaymaniyah.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Zamand Karim، CC BY-SA 4.0
+- village-road.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Department of Defense. American Forces Information Service. Defense Visual Infor، Public domain
+- water.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، HendrixHammer، CC BY-SA 4.0
+- wheat.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Dreamy Pixel، CC BY 4.0
