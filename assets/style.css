@@ -611,3 +611,71 @@ header{background:rgba(255,255,255,.92)}
   .media,.reel,.video-feat{transition:none}
   .card:hover .media,.misc-card:hover .media,.side-story:hover .media,.feat:hover .media,.hero-main:hover .media,.article-photo:hover .media,.reel:hover,.video-feat:hover{transform:none}
 }
+
+/* ===== نظام تصميم NNS-V0 (فيغما 105:1577) — ألوان مقروءة من الملف =====
+   ورقي متدرج #E4E2DE→#FFFFFF، حبر #111723، رمادي #727880،
+   قرمزي #C51C37/#EE2041، برتقالي تمييز #FF8A35، كحلي عميق #061177→#0022AF.
+   الخط يبقى Alexandria فقط. */
+:root{
+  --paper:#F6F5F3;--paper-grad:linear-gradient(180deg,#E4E2DE 0%,#F1F0EE 25%,#FCFBFB 45%,#FFFFFF 60%);
+  --ink:#111723;--mut:#727880;--line:#D9D9DC;
+  --crimson:#C51C37;--crimson-bright:#EE2041;--crimson-deep:#8D0A1C;
+  --orange:#FF8A35;
+  --navy-deep:#061177;--navy-grad:linear-gradient(135deg,#070530 0%,#0A1477 41%,#061B95 59%,#0022AF 100%);
+  --red-grad:linear-gradient(135deg,#8C001B 0%,#BB0E2E 47%,#E31C3D 77%,#EE2041 100%);
+  --canvas:#F6F5F3;--canvas-alt:#EDECE9;
+}
+body{background:var(--paper-grad);background-attachment:fixed;color:var(--ink)}
+/* لوح نصي أبيض بحواف مدورة فوق الورقي */
+.card,.misc-card,.prog,.split>div,.sport-empty,.empty{background:#FFFFFF;border-color:var(--line)}
+.hero-side,.latest-col{background:rgba(255,255,255,.82);border:1px solid var(--line);border-radius:var(--r-img);padding:var(--s3)}
+/* حبة موقع/قسم قرمزية كما في المرجع */
+.kicker{display:inline-flex;align-items:center;gap:6px;background:var(--crimson);color:#fff!important;padding:3px 12px;border-radius:999px;font-size:.78rem;width:fit-content}
+.kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.card .kicker,.misc-card .kicker{margin-top:10px}
+.hero-main .kicker{background:var(--crimson);color:#fff;padding:3px 12px}
+.dark-sec .kicker{background:var(--orange);color:#111723!important}
+.dark-sec .kicker:before{background:var(--crimson-deep)}
+/* فاصل بقسم قرمزي وبرتقالي */
+.sec-head{border-bottom:1px solid var(--line);position:relative}
+.sec-head:after{content:"";position:absolute;bottom:-1px;inset-inline-start:0;width:120px;height:3px;background:linear-gradient(90deg,var(--orange) 0 34px,var(--crimson-bright) 34px);border-radius:99px}
+.sec-head h2:before{background:var(--orange)}
+.latest-head{border-bottom-color:var(--line);position:relative}
+.latest-head:after{content:"";position:absolute;bottom:-1px;inset-inline-start:0;width:72px;height:3px;background:linear-gradient(90deg,var(--orange) 0 24px,var(--crimson-bright) 24px);border-radius:99px}
+/* عناوين حبرية، ملخص رمادي، تمييز برتقالي */
+h1,h2,h3{color:var(--ink)}
+.dark-sec h2,.dark-sec h3,.dark-sec .feat-text h3{color:#fff}
+.feat-text p,.side-story p,.prog p,.meta{color:var(--mut)}
+.card:hover h3,.side-story:hover h3,.feat:hover h3,.misc-card:hover h3{color:var(--crimson)}
+.card h3,.side-story h3,.feat h3,.misc-card h3{background-image:linear-gradient(90deg,var(--orange),var(--crimson-bright))}
+/* شريط وتذييل وأقسام داكنة بتدرجات المرجع */
+.topbar{background:var(--navy-grad)}
+.ticker{background:var(--red-grad)}
+.ticker b{background:var(--crimson-deep);border-radius:999px}
+.livebtn{background:var(--red-grad);border-radius:999px}
+.livebtn:before{background:var(--orange)}
+.dark-sec{background:var(--navy-grad)}
+.dark-sec .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18)}
+footer{background:var(--navy-grad);border-top:4px solid var(--orange)}
+footer h4:after{background:linear-gradient(90deg,var(--orange) 0 14px,var(--crimson-bright) 14px)}
+.follow-band{background:#FFFFFF;border-top:3px solid var(--crimson)}
+.follow-links a{background:var(--navy-deep);border-radius:999px}
+.follow-links a:hover{background:var(--crimson)}
+/* أرقام وتبويبات بنظام المرجع */
+.rank b{background:var(--navy-deep)}
+.rank li:nth-child(odd) b{background:var(--crimson)}
+.rank .rank-bar i{background:linear-gradient(90deg,var(--orange),var(--crimson-bright))}
+.feed-tabs button[aria-selected="true"]{background:var(--navy-deep)}
+.feed-tabs button.urgent[aria-selected="true"]{background:var(--crimson)}
+.more{border-radius:999px;color:var(--crimson)}
+.readmore{color:var(--crimson)}
+.prog{border-top-color:var(--navy-deep)}
+.prog:nth-child(2){border-top-color:var(--orange)}
+.prog-tag{color:var(--crimson)}
+/* مقال: لوح أبيض، مقدمة بحد قرمزي، تعليق رمادي */
+.article{background:#FFFFFF;border:1px solid var(--line);border-radius:var(--r-img);margin-block:var(--s5);box-shadow:0 18px 38px -18px rgba(17,23,35,.25)}
+.article .lead{border-inline-start-color:var(--crimson)}
+.photo-credit{color:var(--mut);border-bottom-color:var(--line)}
+::selection{background:var(--orange);color:#111723}
+#progress{background:linear-gradient(90deg,var(--orange),var(--crimson-bright))}
+#toTop{background:var(--crimson);border-radius:50%}
