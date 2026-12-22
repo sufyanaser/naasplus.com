@@ -65,4 +65,55 @@ if("IntersectionObserver" in window){
   },{threshold:.5});
   counters.forEach(function(el){cio.observe(el)});
 }else counters.forEach(runCounter);
+
+/* خلاصة بتبويبات: أهم / الأحدث / مخصص لك (الأنبار أولاً) / عاجل */
+var feedList=document.getElementById("feedList");
+if(feedList){
+  var stories=[
+    {t:"مطار الأنبار الدولي.. وين وصل، وليش تأخر كل هالسنين؟",u:"article-airport.html",c:"الأنبار",d:"2026-12-22",dl:"22 كانون الأول",rank:3,urgent:0},
+    {t:"دخول أهالي العويسات إلى مناطقهم بعد سنوات من النزوح",u:"article-owaisat.html",c:"الأنبار",d:"2026-12-21",dl:"21 كانون الأول",rank:2,urgent:1},
+    {t:"انتشار مسلح بالمدخل الشرقي للأنبار على سريع الفلوجة",u:"article-fallujah.html",c:"الأنبار",d:"2026-12-21",dl:"21 كانون الأول",rank:1,urgent:1},
+    {t:"من نفّذ الهجوم على طريق بغداد البصرة؟",u:"article-baghdad-basra.html",c:"العراق",d:"2026-12-21",dl:"21 كانون الأول",rank:4,urgent:1},
+    {t:"الجيش على حدود كردستان.. باتفاق، مو بصدام؟",u:"article-border.html",c:"العراق",d:"2026-12-20",dl:"20 كانون الأول",rank:5,urgent:0},
+    {t:"كهرباء أرخص للمصانع.. وقرارات تفتح باب الصناعة؟",u:"article-industry.html",c:"اقتصاد",d:"2026-12-20",dl:"20 كانون الأول",rank:6,urgent:0},
+    {t:"رجعوا لعكاشات.. راح يرجع الفوسفات؟",u:"article-akashat.html",c:"الأنبار",d:"2026-12-19",dl:"19 كانون الأول",rank:7,urgent:0},
+    {t:"مولدات الأنبار.. منو يحدد سعر الأمبير بمنطقتك؟",u:"article-generators.html",c:"الأنبار",d:"2026-12-19",dl:"19 كانون الأول",rank:8,urgent:0}
+  ];
+  function renderFeed(mode){
+    var list=stories.slice();
+    if(mode==="top")list.sort(function(a,b){return a.rank-b.rank});
+    else if(mode==="latest")list.sort(function(a,b){return b.d.localeCompare(a.d)||a.rank-b.rank});
+    else if(mode==="foryou")list.sort(function(a,b){return ((b.c==="الأنبار")-(a.c==="الأنبار"))||b.d.localeCompare(a.d)});
+    else if(mode==="urgent")list=list.filter(function(x){return x.urgent});
+    feedList.innerHTML=list.slice(0,6).map(function(x){
+      return '<li><a href="'+x.u+'">'+x.t+'</a><div class="fmeta"><span class="cat">'+x.c+'</span><time datetime="'+x.d+'">'+x.dl+'</time>'+(x.urgent?'<span class="live-tag">تغطية ناس+</span>':'')+'</div></li>';
+    }).join("");
+  }
+  var tabs=[].slice.call(document.querySelectorAll(".feed-tabs button"));
+  tabs.forEach(function(btn,i){
+    btn.addEventListener("click",function(){
+      tabs.forEach(function(b){b.setAttribute("aria-selected","false")});
+      btn.setAttribute("aria-selected","true");renderFeed(btn.getAttribute("data-feed"));
+    });
+    btn.addEventListener("keydown",function(e){
+      var n=null;
+      if(e.key==="ArrowLeft")n=tabs[(i+1)%tabs.length];
+      if(e.key==="ArrowRight")n=tabs[(i-1+tabs.length)%tabs.length];
+      if(n){n.focus();n.click()}
+    });
+  });
+  renderFeed("top");
+}
+/* فهرس جانبي لاصق: إبراز القسم الحالي */
+var idxLinks=[].slice.call(document.querySelectorAll(".side-index a"));
+if(idxLinks.length&&"IntersectionObserver" in window){
+  var spy=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        idxLinks.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id)});
+      }
+    });
+  },{rootMargin:"-30% 0px -60% 0px"});
+  idxLinks.forEach(function(a){var t=document.querySelector(a.getAttribute("href"));if(t)spy.observe(t)});
+}
 })();
