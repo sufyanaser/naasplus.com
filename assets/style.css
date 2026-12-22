@@ -700,3 +700,58 @@ footer h4:after{background:linear-gradient(90deg,var(--orange) 0 14px,var(--crim
 .reel-desc b{position:static;color:#fff;font-size:.98rem;line-height:1.55;background:none;backdrop-filter:none;padding:0}
 .video-desc .platform,.reel-desc .platform{position:static;justify-self:start;background:var(--crimson);color:#fff;font-size:.72rem;font-weight:800;padding:3px 10px;border-radius:999px}
 @media(prefers-reduced-motion:reduce){.vplay,.reel-cover{transition:none}.video-feat:hover .vplay,.reel:hover .vplay{transform:translate(50%,-50%)}.reel:hover .reel-cover{transform:none}}
+
+/* ===== إصلاح هفوات المقارنة الأربع (2026-12-22) ===== */
+/* 4) تقليل الأسطر قبل المحتوى: شريط علوي رفيع + ترويسة أخف + بحث أيقونة هادئة */
+.topbar .wrap{min-height:26px;font-size:.78rem}
+.head{min-height:56px}
+.logo img{height:38px}
+.iconbtn{border:0;background:transparent;width:44px;height:44px;color:var(--ink)}
+.iconbtn:hover{color:var(--crimson);background:rgba(17,23,35,.05);border-radius:50%}
+.livebtn{min-height:40px;padding-inline:18px}
+
+/* 3) شريط هادئ ورقي/أبيض، حبة عاجل حمراء صغيرة، إيقاف أيقونة */
+.ticker{background:rgba(255,255,255,.88);color:var(--ink);border-bottom:1px solid var(--line);backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2)}
+.ticker .wrap{min-height:44px}
+.ticker b{background:var(--crimson);color:#fff;border-radius:999px;padding:4px 14px;font-size:.8rem;display:inline-flex;align-items:center;gap:6px}
+.ticker b:before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.8s ease-in-out infinite}
+.ticker .track a{color:var(--ink);opacity:.88;font-weight:600}
+.ticker .track a:hover{opacity:1;color:var(--crimson)}
+.ticker-pause{background:transparent;color:var(--mut);border:0;width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;font-size:.72rem;display:grid;place-items:center}
+.ticker-pause:hover{background:rgba(17,23,35,.06);color:var(--ink)}
+
+/* 1+2) شبكة: عمود أيمن أعرض، تبويبات حبة عائمة فوق العمود الأوسط */
+.hero3{grid-template-columns:348px minmax(0,1fr) 320px;grid-template-areas:"side tabs latest" "side main latest";row-gap:14px;padding-top:var(--s3)}
+.hero-side{grid-area:side}
+.hero-main{grid-area:main}
+.latest-col{grid-area:latest}
+.feed-tabs{grid-area:tabs;justify-self:center;width:min(560px,100%);margin:0;padding:4px;gap:4px;border-radius:999px;box-shadow:0 10px 28px -12px rgba(17,23,35,.35)}
+.feed-tabs button{font-size:.92rem;padding:10px 8px;min-height:44px}
+.feed-tabs button[aria-selected="true"]{box-shadow:0 4px 14px -4px rgba(6,17,119,.55)}
+.feed-tabs button.urgent[aria-selected="true"]{box-shadow:0 4px 14px -4px rgba(197,28,55,.6)}
+
+/* بطاقات جانبية: صورة عريضة أعلى، عنوان بسطرين تحتها */
+.hero-side{background:transparent;border:0;padding:0}
+.side-story{padding-block:0 var(--s3);margin-bottom:var(--s3)}
+.side-story a{display:block}
+.side-story .media{aspect-ratio:16/9;border-radius:var(--r-img);margin-bottom:10px}
+.side-story .kicker{margin:0 0 6px}
+.side-story h3{font-size:1.08rem;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.side-story .meta{margin-top:5px}
+
+/* 4) عنوان رئيسي أصغر بسطرين/ثلاثة وملخص أوضح */
+.hero-main h1{font-size:clamp(1.45rem,1.1rem + 1.1vw,2rem);line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hero-main .meta{font-size:1rem;line-height:1.8;color:#454e5e;margin-top:8px}
+.hero-caption{padding-top:12px}
+
+@media(max-width:1100px){
+  .hero3{grid-template-columns:1fr 1fr;grid-template-areas:"tabs tabs" "main main" "side latest"}
+  .hero-main{order:0}
+}
+@media(max-width:760px){
+  .hero3{grid-template-columns:1fr;grid-template-areas:"tabs" "main" "side" "latest"}
+  .feed-tabs button{font-size:.85rem;padding-inline:4px}
+  .side-story a{display:block}
+  .side-story .media{aspect-ratio:16/9}
+}
+@media(prefers-reduced-motion:reduce){.ticker b:before{animation:none}}

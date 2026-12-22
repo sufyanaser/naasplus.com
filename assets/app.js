@@ -31,7 +31,7 @@ if(ticker&&!ticker.querySelector(".track")){
   }
 }
 var pauseBtn=document.querySelector(".ticker-pause");
-if(pauseBtn)pauseBtn.addEventListener("click",function(){var t=document.querySelector(".ticker");var p=t.classList.toggle("paused");pauseBtn.setAttribute("aria-pressed",p);pauseBtn.textContent=p?"تشغيل الشريط":"إيقاف الشريط"});
+if(pauseBtn)pauseBtn.addEventListener("click",function(){var t=document.querySelector(".ticker");var p=t.classList.toggle("paused");pauseBtn.setAttribute("aria-pressed",p);pauseBtn.textContent=p?"▶":"❚❚";pauseBtn.setAttribute("aria-label",p?"تشغيل الشريط":"إيقاف الشريط");pauseBtn.title=p?"تشغيل الشريط":"إيقاف الشريط"});
 /* reveal on scroll with stagger */
 var targets=document.querySelectorAll(".rv,.card,.split>div,.reel,.stat,.article>*");
 targets.forEach(function(el){el.classList.add("rv");
