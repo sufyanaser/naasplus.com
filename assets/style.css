@@ -522,3 +522,16 @@ footer{margin-top:0}
   .sec-head h2:before{transform:none;transition:none}
   .head{transition:none}
 }
+
+/* ===== defect fixes from live screenshots (2026-12-22) ===== */
+/* ticker: label and pause stay fixed, track scrolls inside its own viewport */
+.ticker .wrap{gap:var(--s2)}
+.ticker b{position:relative;z-index:3}
+.ticker-view{flex:1 1 auto;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.ticker .track{padding-inline-start:0}
+.ticker-pause{position:relative;z-index:3;margin-inline-start:0;background:var(--navy)}
+/* headline: one clean sweep line only, no per-line text underline */
+.card h3,.side-story h3,.feat h3,.misc-card h3{text-decoration:none}
+/* alt sections: full-bleed band, content stays on the 1280 grid, no grey side blocks */
+.sec.alt{box-shadow:none;clip-path:none;background:var(--canvas-alt);max-width:none;padding-inline:max(var(--s3),calc((100vw - 1280px)/2 + var(--s5)))}
+@media(max-width:1023px){.sec.alt{padding-inline:var(--s3)}}

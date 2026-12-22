@@ -21,10 +21,13 @@ var ticker=document.querySelector(".ticker .wrap");
 if(ticker&&!ticker.querySelector(".track")){
   var links=[].slice.call(ticker.querySelectorAll("a"));
   if(links.length){
+    var view=document.createElement("span");view.className="ticker-view";
     var track=document.createElement("span");track.className="track";
     links.forEach(function(a){track.appendChild(a)});
     links.forEach(function(a){var c=a.cloneNode(true);c.setAttribute("aria-hidden","true");c.setAttribute("tabindex","-1");track.appendChild(c)});
-    ticker.appendChild(track);
+    view.appendChild(track);
+    var label=ticker.querySelector("b");
+    if(label&&label.nextSibling)ticker.insertBefore(view,label.nextSibling);else ticker.appendChild(view);
   }
 }
 var pauseBtn=document.querySelector(".ticker-pause");
