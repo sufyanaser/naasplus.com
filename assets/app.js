@@ -11,7 +11,7 @@ top.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduced?
 var header=document.querySelector("header");
 function onScroll(){
   var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
-  bar.style.width=(max>0?(h.scrollTop/max)*100:0)+"%";
+  bar.style.transform="scaleX("+(max>0?(h.scrollTop/max):0)+")";
   if(header)header.classList.toggle("scrolled",h.scrollTop>10);
   top.classList.toggle("show",h.scrollTop>600);
 }
