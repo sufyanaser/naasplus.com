@@ -12,7 +12,7 @@ var header=document.querySelector("header");
 function onScroll(){
   var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
   bar.style.transform="scaleX("+(max>0?(h.scrollTop/max):0)+")";
-  if(header)header.classList.toggle("scrolled",h.scrollTop>10);
+  if(header)header.classList.toggle("scrolled",h.scrollTop>80);
   top.classList.toggle("show",h.scrollTop>600);
 }
 window.addEventListener("scroll",onScroll,{passive:true});onScroll();
