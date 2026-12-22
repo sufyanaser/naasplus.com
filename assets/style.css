@@ -833,3 +833,22 @@ a.card h3{margin-inline:0}
 .side-story .meta,.latest-wide .meta{margin-top:14px}
 .latest-wide{border:1px solid rgba(227,224,218,.9);box-shadow:var(--shadow-sm)}
 .latest-wide:hover,.latest-wide:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+
+/* ---------- QA fixes 2026-12-22: ticker fade, meta wrap, programme mark, hero balance ---------- */
+/* 1) ticker: fade only the trailing (left) edge; the RTL start edge stays fully visible */
+.ticker-view{mask-image:linear-gradient(90deg,transparent,#000 28px)}
+/* 2) card footer date never wraps onto a second line */
+.card .meta,.side-story .meta,.latest-wide .meta{white-space:nowrap}
+.side-story .meta{font-size:12px}
+/* 3) programme circle inset inside its panel, never clipped by the card edge */
+.side-horizontal,.side-text,.side-program{padding:16px}
+.side-program{overflow:visible}
+.program-mark{flex:none}
+/* hero columns end on one line: stretch and distribute the slack between items */
+@media(min-width:761px){
+  .hero3{align-items:stretch}
+  .hero-side,.hero-center{justify-content:space-between}
+}
+@media(min-width:1101px){
+  .latest-col{justify-content:space-between}
+}
