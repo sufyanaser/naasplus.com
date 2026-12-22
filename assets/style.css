@@ -679,3 +679,24 @@ footer h4:after{background:linear-gradient(90deg,var(--orange) 0 14px,var(--crim
 ::selection{background:var(--orange);color:#111723}
 #progress{background:linear-gradient(90deg,var(--orange),var(--crimson-bright))}
 #toTop{background:var(--crimson);border-radius:50%}
+
+/* ===== فيديو وريلز: زر زجاجي في المنتصف، بلا نص على الغلاف، وصف أسفل الفيديو ===== */
+.video-feat{aspect-ratio:16/10}
+.video-feat:after{display:none}
+.reel{display:flex;flex-direction:column;aspect-ratio:auto;background:transparent;overflow:visible}
+.reel:before{display:none}
+.reel-cover{position:relative;display:block;overflow:hidden;border-radius:var(--r-img);aspect-ratio:9/14;background:#000;transition:box-shadow .5s var(--ease),transform .5s var(--ease)}
+.reel-cover img{width:100%;height:100%;object-fit:cover}
+.reel:hover .reel-cover,.reel:focus-visible .reel-cover{box-shadow:var(--img-shadow);transform:translateY(-5px)}
+.reel:hover,.reel:focus-visible{box-shadow:none;transform:none}
+/* زر تشغيل زجاجي في المنتصف تماماً */
+.vplay{position:absolute;top:50%;inset-inline-start:50%;z-index:3;width:68px;height:68px;margin:0;transform:translate(50%,-50%);border-radius:50%;display:grid;place-items:center;font-size:22px;color:#fff;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);box-shadow:0 10px 28px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.6);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);transition:transform .4s var(--ease),background .3s var(--ease)}
+.reel .vplay{width:54px;height:54px;font-size:17px}
+.video-feat:hover .vplay,.reel:hover .vplay{transform:translate(50%,-50%) scale(1.12);background:rgba(197,28,55,.55)}
+/* الوصف نصياً أسفل الفيديو */
+.video-desc{display:flex;align-items:center;gap:10px;padding-top:12px;color:#fff}
+.video-desc b{font-size:1.25rem;line-height:1.5}
+.reel-desc{display:grid;gap:4px;padding-top:10px}
+.reel-desc b{position:static;color:#fff;font-size:.98rem;line-height:1.55;background:none;backdrop-filter:none;padding:0}
+.video-desc .platform,.reel-desc .platform{position:static;justify-self:start;background:var(--crimson);color:#fff;font-size:.72rem;font-weight:800;padding:3px 10px;border-radius:999px}
+@media(prefers-reduced-motion:reduce){.vplay,.reel-cover{transition:none}.video-feat:hover .vplay,.reel:hover .vplay{transform:translate(50%,-50%)}.reel:hover .reel-cover{transform:none}}
