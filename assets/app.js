@@ -1,1 +1,69 @@
-document.querySelector('.burger')?.addEventListener('click',()=>document.querySelector('nav').classList.toggle('open'));
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* burger */
+var burger=document.querySelector(".burger"),nav=document.querySelector("nav");
+if(burger&&nav)burger.addEventListener("click",function(){nav.classList.toggle("open")});
+/* progress bar + header shadow + toTop */
+var bar=document.createElement("div");bar.id="progress";document.body.appendChild(bar);
+var top=document.createElement("button");top.id="toTop";top.setAttribute("aria-label","العودة للأعلى");top.textContent="↑";document.body.appendChild(top);
+top.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduced?"auto":"smooth"})});
+var header=document.querySelector("header");
+function onScroll(){
+  var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+  bar.style.width=(max>0?(h.scrollTop/max)*100:0)+"%";
+  if(header)header.classList.toggle("scrolled",h.scrollTop>10);
+  top.classList.toggle("show",h.scrollTop>600);
+}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+/* ticker marquee: wrap links in track and duplicate */
+var ticker=document.querySelector(".ticker .wrap");
+if(ticker&&!ticker.querySelector(".track")){
+  var links=[].slice.call(ticker.querySelectorAll("a"));
+  if(links.length){
+    var track=document.createElement("span");track.className="track";
+    links.forEach(function(a){track.appendChild(a)});
+    links.forEach(function(a){track.appendChild(a.cloneNode(true))});
+    ticker.appendChild(track);
+  }
+}
+/* reveal on scroll with stagger */
+var targets=document.querySelectorAll(".card,.sec,.split>div,.hero-main,.reel,.stat,.article>*");
+targets.forEach(function(el,i){el.classList.add("reveal");el.style.transitionDelay=((i%6)*70)+"ms"});
+if(reduced||!("IntersectionObserver" in window)){
+  targets.forEach(function(el){el.classList.add("in")});
+}else{
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}});
+  },{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+  targets.forEach(function(el){io.observe(el)});
+}
+/* animated counters */
+var counters=document.querySelectorAll("[data-count]");
+function runCounter(el){
+  var end=parseInt(el.getAttribute("data-count"),10)||0;
+  if(reduced){el.textContent=end;return}
+  var start=null;
+  function step(t){
+    if(!start)start=t;
+    var p=Math.min((t-start)/1200,1);
+    el.textContent=Math.round(end*(1-Math.pow(1-p,3)));
+    if(p<1)requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+if("IntersectionObserver" in window){
+  var cio=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){runCounter(e.target);cio.unobserve(e.target)}});
+  },{threshold:.5});
+  counters.forEach(function(el){cio.observe(el)});
+}else counters.forEach(runCounter);
+/* hero parallax-lite */
+var heroImg=document.querySelector(".hero-main img");
+if(heroImg&&!reduced){
+  window.addEventListener("scroll",function(){
+    var y=window.scrollY;
+    if(y<700)heroImg.style.transform="translateY("+(y*.12)+"px) scale(1.08)";
+  },{passive:true});
+}
+})();
