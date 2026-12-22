@@ -1,85 +1,72 @@
-# مصادر الصور وتراخيصها
+# مصادر الصور
 
-كل الصور من ويكيميديا كومنز، نُزّلت بدقة عالية، والصور العامة موسومة توضيحية في صفحات الأخبار ولا تمثل الحدث بعينه.
+## صور الأخبار الأصلية
+- airport.jpg — وكالة الأنباء العراقية (واع) — عبر وكالة الاقتصاد نيوز — https://ina.iq/ar/local/256098-.html
+- akashat.jpg — شبكة 964 — بيان المكتب الإعلامي لمحافظ الأنبار — https://964media.com/748260/
+- akashat-qaim-departure.jpg — الأنوار (نقلاً عن الميادين/واع) — https://anwartv2.com/archives/152995
+- akashat-registration.jpg — كلمة الإخبارية (خبر واع) — https://www.kalimaiq.com/news/details/75577
+- akashat-return-procedures.jpg — شبكة الساعة الإعلامية — https://nabdapp.com/t/182452109-22e231 — معالجة: crop: removed top strip with channel logo and bottom strip with site watermark
+- anbar-captagon-balloons.jpg — شبكة 964 — بيان قيادة قوات الحدود — https://964media.com/746617/
+- anbar-compensation.jpg — الديرة — الرمادي — https://ns3.sana3a.com/11957-13.html
+- anbar-culture-festival.jpg — وكالة الأنباء العراقية (واع) / وزارة الثقافة — https://ina.iq/ar/art/281296-.html — معالجة: crop: removed bottom strip with small watermark
+- anbar-officers-loans.jpg — شبكة 964 — بيان إعلام مجلس القضاء الأعلى — https://964media.com/742305/
+- arnold-iraq-future.jpg — شفق نيوز — https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D8%B1%D9%86%D9%88%D9%84%D8%AF-%D9%8A%D8%B4%D8%AA%D8%B1%D8%B7-%D8%B9%D9%82%D8%AF%D8%A7-%D9%84%D9%804-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87-%D8%A8%D9%8A%D9%88%D9%86%D8%B3-%D9%85%D8%AD%D9%85%D9%88%D8%AF
+- baghdad-basra.jpg — شفق نيوز (الصورة) / العربية (الخبر) — https://www.alarabiya.net/arab-and-world/iraq/2026/12/21/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-4-%D9%82%D8%AA%D9%84%D9%89-%D9%81%D9%8A-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%82-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9
+- baghdad-erbil-deal.jpg — الجزيرة نت — https://www.aljazeera.net/news/2026/12/2/%d8%a8%d8%ba%d8%af%d8%a7%d8%af-%d9%88%d8%a3%d8%b1%d8%a8%d9%8a%d9%84-%d8%aa%d8%aa%d9%81%d9%82%d8%a7%d9%86-%d8%b9%d9%84%d9%89-%d8%aa%d8%b3%d9%88%d9%8a%d8%a9-%d8%ab%d9%84%d8%a7%d8%ab%d8%a9
+- baghdad-gathering.jpg — كوردستان 24 (الخبر) / Gulan Media (الصورة) — https://www.kurdistan24.net/ar/story/961852
+- baghdad-human-rights-festival.jpg — جريدة التآخي / وزارة الثقافة — https://altaakhi.net/2026/12/309614/
+- basra-black-oil.jpg — وكالة الاستخبارات والتحقيقات الاتحادية — عبر Roj News — https://www.zaquranews.iq/news/08df553d-362d-4efe-81aa-4c94ccea96a0
+- basra-oil-smuggling-arrests.jpg — شبكة 964 — بيان جهاز مكافحة الإرهاب — https://964media.com/749202/
+- basra-tanker-attack.jpg — JewishStatus / Israel Online — https://jewishstatus.com/s/israel-online/fe912b86-6a2b-402a-8047-e18cb08b72b4 — معالجة: converted to JPEG; no crop
+- border.jpg — مدار الناس — بيان المكتب الإعلامي لرئيس مجلس الوزراء — https://www.madaralnass.com/news/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%81%D9%8A-%D8%A8%D8%AF%D8%A7%D8%AF-%D8%B9%D9%84%D9%89-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AC%D9%85%D9%8A%D8%B9-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%85%D8%A7-%D9%81%D9%8A%D9%87%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D9%83%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%BA%D8%B1%D9%81%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9- — معالجة: converted to JPEG; no crop
+- border-ops-room.jpg — مدار الناس — بيان المكتب الإعلامي لرئيس مجلس الوزراء — https://www.madaralnass.com/news/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%81%D9%8A-%D8%A8%D8%AF%D8%A7%D8%AF-%D8%B9%D9%84%D9%89-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AC%D9%85%D9%8A%D8%B9-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D9%85%D8%A7-%D9%81%D9%8A%D9%87%D8%A7-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D9%83%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%BA%D8%B1%D9%81%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9- — معالجة: converted to JPEG; no crop
+- brigades-dissolved.jpg — وكالة الأنباء العراقية (واع) — https://ina.iq/ar/282729-45-46-47.html — معالجة: converted to JPEG; small corner mark covered
+- budget-2027-delay.jpg — Top RT News — بيان المكتب الإعلامي لرئيس مجلس الوزراء — https://top-rt-news.com/50797/ — معالجة: converted to JPEG; no crop
+- bzeibiz-census.jpg — شبكة 964 — https://964media.com/743471/ — معالجة: converted to JPEG; small corner logo blurred
+- cabinet-displacement-fund.jpg — قناة الرشيد — بيان المكتب الإعلامي لرئيس مجلس الوزراء — https://www.alrasheedmedia.com/2026/12/08/717680/ — معالجة: converted to JPEG; no crop
+- cts-drones-baghdad.jpg — 964 Media — صور نشرها جهاز مكافحة الإرهاب — https://en.964media.com/57437/ — معالجة: converted to JPEG; no crop
+- dhiqar-vehicle-investigation.jpg — RT Arabic (عبر Elkanana News) — https://elkanananews.com/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d8%af%d9%8a%d9%86-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%85%d8%b1%d9%83%d8%a8%d8%a9-%d8%a8%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d9%81%d9%8a-%d8%b0%d9%8a/ — معالجة: converted to JPEG; small corner logo covered
+- eisenkot-government.jpg — صحيفة عاجل — https://ajel.sa/international/rg6150eg9 — معالجة: converted to JPEG; cropped thin frame and bottom banner strip only
+- erbil-calligraphy.jpg — وكالة الأنباء العراقية (واع) — https://ina.iq/ar/art/282161-74.html — معالجة: converted to JPEG; no crop
+- fallujah-journalist.jpg — جمعية الدفاع عن حرية الصحافة في العراق — https://pfaa-iq.com/?p=17800 — معالجة: converted to JPEG; no crop; largest verifiable version found is 750px wide
+- fed-rate-hike.jpg — Malay Mail — https://www.malaymail.com/news/money/2026/12/10/fed-hikes-rates-despite-trumps-fury-president-accuses-central-bank-of-trying-to-kill-us-economy/246659 — معالجة: converted WebP to JPEG; no crop
+- football-academy-baghdad.jpg — الوكالة الوطنية العراقية للأنباء (نينا) — http://ninanews.com/website/News/Details?key=1331739
+- gaza-cold-deaths.jpg — SWI swissinfo.ch / رويترز — https://www.swissinfo.ch/ara/%D9%88%D9%81%D8%A7%D8%A9-%D8%B1%D8%B6%D9%8A%D8%B9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9-%D9%88%D8%B3%D8%B7-%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%AC%D8%AA%D8%A7%D8%AD-%D8%AE%D9%8A%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86/92519249
+- generators.jpg — جريدة المدى — https://almadapaper.net/465445/ — معالجة: blurred small top-left corner logo
+- haditha-explosives.jpg — آشور لاند (بيان قيادة شرطة الأنبار) — https://ashourland.net/2026/12/20/%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a7%d9%84%d8%a3%d9%86%d8%a8%d8%a7%d8%b1-%d8%aa%d8%b9%d8%ab%d8%b1-%d8%b9%d9%84%d9%89-30-%d8%b9%d8%a8%d9%88%d8%a9-%d9%86%d8%a7%d8%b3%d9%81%d8%a9-%d9%88%d9%85%d9%82%d8%b0/ — معالجة: blurred small top-right corner logo; official sign in scene kept
+- heavy-machinery-project.jpg — الوكالة الوطنية العراقية للأنباء (نينا) — http://ninanews.com/website/News/Details?Key=1332196
+- hormuz-tankers.jpg — StockBiz (لقطة من فيديو بحرية الحرس الثوري) — https://stockbiz.vn/en/news/iran-says-four-oil-tankers-caught-fire-in-a-single-afternoon-in-hormuz/43198229 — معالجة: cropped blurred side bars and bottom caption strip; upscaled to 800px wide
+- industry.jpg — الوكالة الوطنية العراقية للأنباء (نينا) — http://ninanews.com/website/News/Details?key=1332313
+- iran-economic-war-council.jpg — موقع ألف (فارس) — https://www.alef.ir/news/4050925073.html
+- iranian-gas-electricity.jpg — وكالة حرية — https://huria.news/%d8%a7%d9%84%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d8%aa%d9%86%d9%81%d9%8a-%d8%a7%d9%84%d8%aa%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84-%d9%84%d9%84%d8%ba%d8%a7%d8%b2-%d8%a7%d9%84%d8%a5/
+- iraq-super-cup.jpg — الوكالة الوطنية العراقية للأنباء (نينا) — http://ninanews.com/website/News/Details?key=1332479
+- iraq-youth-iran-friendlies.jpg — الوكالة الوطنية العراقية للأنباء (نينا) / الاتحاد العراقي لكرة القدم — https://ninanews.com/website/News/Details?key=1331590
+- jurf-registration.jpg — إرم نيوز — https://www.arampost.com/tags/%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7%D8%B1 — معالجة: blurred small bottom-right corner logo
+- kirkuk-culture-festival.jpg — الوكالة الوطنية العراقية للأنباء (نينا) — http://ninanews.com/website/News/Details?key=1331313
+- kubaisa-water.jpg — قائممقامية قضاء هيت — https://www.facebook.com/mayorheet/posts/pfbid02Cxvxuxv5Cv2Awzt6hWeQeijadaCnWx4fyfqD8QNmjvtSY3uY7v3S6upbNt3Ggqyzl
+- oil-fields-term-sheets.jpg — شبكة 964 (بيان المكتب الإعلامي لرئيس الوزراء) — https://964media.com/747072/
+- owaisat.jpg — وكالة الأنباء العراقية (واع) — https://ina.iq/ar/photo-reports/283303-.html — معالجة: لا شعار ظاهر؛ قصّ تأطيري فقط
+- owaisat-first-return.jpg — وكالة الأنباء العراقية (واع) — https://ina.iq/ar/photo-reports/283303-.html — معالجة: لا شعار ظاهر؛ قصّ تأطيري فقط
+- qatar-budget-2027.jpg — الجزيرة نت / وزارة المالية القطرية — https://www.aljazeera.net/ebusiness/2026/12/10/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d9%85%d9%88%d8%a7%d8%b2%d9%86%d8%a9-%d9%82%d8%b7%d8%b1-2027 — معالجة: لا شعار مضاف؛ اسم الوزارة على المنصة جزء من المشهد
+- ramadi-house-fire.jpg — وكالة الفيديو الإخبارية (بيان مديرية الدفاع المدني في الأنبار) — https://video-agencyia.iq/Detail/101013
+- saladin-wheat-plan.jpg — وزارة الزراعة العراقية — https://www.zeraa.gov.iq/?article=5591
+- saqlawiyah-file.jpg — صحيفة عكاظ — https://www.okaz.com.sa/ampArticle/2281812
+- sulaymaniyah-carnival.jpg — وكالة الأنباء العراقية (واع) — https://ina.iq/ar/mix/283281-.html — معالجة: لا شعار ظاهر؛ قصّ الشريطين الأسودين فقط
+- syria-terror-law.jpg — تلفزيون سوريا — https://www.syria6.com/72606/المحكمة-الدستورية-العليا-توقف-العمل-بقانون-مكافحة-الإرهاب-في-سوريا.html — معالجة: لا شعار ظاهر في هذه النسخة
+- ukraine-truces.jpg — النهار / AFP — https://www.annahar.com/tags/%D9%83%D9%8A%D9%8A%D9%81
+- wata-return.jpg — شبكة 964 — https://964media.com/746276/
+- zaidi-corruption-pledge.jpg — رووداو — https://tajrud.com/stories/10519
+- zaidi-jurf-entry.jpg — الجزيرة نت (المكتب الإعلامي لرئيس الوزراء العراقي) — https://www.aljazeera.net/news/2026/12/18/%d9%85%d9%86-%d8%a7%d9%86%d8%b3%d8%ad%d8%a7%d8%a8-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a6%d8%a8-%d8%a5%d9%84%d9%89-%d8%af%d8%ae%d9%88%d9%84-%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a
+- zawraa-erbil-league.jpg — صحيفة الخليج — https://www.alkhaleej.ae/2026-12-04/رياضة/رياضة-عربية/الزوراء-يقفز-للمركز-الثاني-ودهوك-يفاجئ-الشرطة
 
-## owaisat.jpg — صورة أرشيفية جوية لمدينة الرمادي (أرشيفية)
-- الملف: File:Ramadi Aerial Picture - April 2008.jpeg
-- المصدر: https://commons.wikimedia.org/wiki/File:Ramadi_Aerial_Picture_-_April_2008.jpeg
-- المصوّر/المالك: Cpl. Jeremy M. Giacomino, USMC
-- الترخيص: Public domain 
-- الأبعاد الأصلية: 4992×3328
+## صور توضيحية بديلة بقيت لعدم توفر صورة أصلية موثقة
+- brent-oil-close — توضيحية
+- euphrates-ramadi-flood — توضيحية
+- fallujah — أرشيفية
+- jazan-port-attack — توضيحية
+- kuwait-air-defence — توضيحية
+- oil-pipelines-syria-turkey — توضيحية
+- syria-currency — توضيحية
 
-## fallujah.jpg — مدينة الفلوجة (أرشيفية)
-- الملف: File:Fallujah.JPEG
-- المصدر: https://commons.wikimedia.org/wiki/File:Fallujah.JPEG
-- المصوّر/المالك: LCPL JOEL A. CHAVERRI, USMC
-- الترخيص: Public domain 
-- الأبعاد الأصلية: 3000×1996
-
-## border.jpg — جبال كردستان في الربيع (توضيحية)
-- الملف: File:Mountains of Kurdistan in spring.jpg
-- المصدر: https://commons.wikimedia.org/wiki/File:Mountains_of_Kurdistan_in_spring.jpg
-- المصوّر/المالك: Khoshhat
-- الترخيص: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
-- الأبعاد الأصلية: 5472×3648
-
-## airport.jpg — مدرج مطار (توضيحية)
-- الملف: File:WSI airport runway 2025.jpg
-- المصدر: https://commons.wikimedia.org/wiki/File:WSI_airport_runway_2025.jpg
-- المصوّر/المالك: BulbazaurREX
-- الترخيص: CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
-- الأبعاد الأصلية: 8064×4536
-
-## akashat.jpg — منجم سطحي مفتوح من الجو (توضيحية)
-- الملف: File:TWIN-BUTTES MINE. AERIAL OF OPEN PIT MINE, 1,000 FEET DEEP. (FROM THE DOCUMERICA-1 EXHIBITION. FOR OTHER IMAGES IN... - NARA - 553049.jpg
-- المصدر: https://commons.wikimedia.org/wiki/File:TWIN-BUTTES_MINE._AERIAL_OF_OPEN_PIT_MINE,_1,000_FEET_DEEP._(FROM_THE_DOCUMERICA-1_EXHIBITION._FOR_OTHER_IMAGES_IN..._-_NARA_-_553049.jpg
-- المصوّر/المالك: Cornelius M. Keyes
-- الترخيص: Public domain 
-- الأبعاد الأصلية: 3000×2029
-
-## industry.jpg — مصنع إسمنت (توضيحية)
-- الملف: File:Goliat Cement factory, Port of Malaga.jpg
-- المصدر: https://commons.wikimedia.org/wiki/File:Goliat_Cement_factory,_Port_of_Malaga.jpg
-- المصوّر/المالك: Thomas Dahlstrøm Nielsen
-- الترخيص: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
-- الأبعاد الأصلية: 6000×4000
-
-## generators.jpg — مولدات ديزل (توضيحية)
-- الملف: File:Diesel Generators.jpg
-- المصدر: https://commons.wikimedia.org/wiki/File:Diesel_Generators.jpg
-- المصوّر/المالك: Aurora Generators
-- الترخيص: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
-- الأبعاد الأصلية: 4032×3024
-
-## baghdad-basra.jpg — طريق عبر أرض صحراوية (توضيحية)
-- الملف: File:Sinai Desert, Egypt, Road through the desert landscape.jpg
-- المصدر: https://commons.wikimedia.org/wiki/File:Sinai_Desert,_Egypt,_Road_through_the_desert_landscape.jpg
-- المصوّر/المالك: Vyacheslav Argenberg
-- الترخيص: CC BY 4.0 https://creativecommons.org/licenses/by/4.0
-- الأبعاد الأصلية: 3072×2048
-
-## صور أرشيف كانون الأول 2026
-
-- baghdad.jpg — خارطة توضيحية بأسلوب ناس+ الموحد — إعداد ناس+
-- basra-port.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Official U.S. Navy photo by Mass Communications Specialist 2nd Class Lenny M. Fr، Public domain
-- damascus.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Vyacheslav Argenberg، CC BY 4.0
-- desert-road.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Pravit، Public domain
-- doha.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Zairon، CC BY 4.0
-- fallujah-city.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، U.S. Navy photo by Photographer&#x27;s Mate 3rd Class John P. Curtis، Public domain
-- fed.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Joe Mabel، CC BY-SA 3.0
-- football-training.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Jonathan Hutchins، CC BY-SA 2.0
-- haditha.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، NASA/Kjell Lindgren، Public domain
-- highway-desert.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Pravit، Public domain
-- jerusalem.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Yazan Jwailes، CC BY-SA 4.0
-- kirkuk.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Chad.r.hill at English Wikipedia، Public domain
-- machinery.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Matthew T Rader، CC BY-SA 4.0
-- mountains-border.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Khoshhat، CC BY-SA 4.0
-- pipeline.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Jason Woodhead، CC BY 2.0
-- powerlines.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Matthew T Rader، CC BY-SA 4.0
-- pumpjack.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Arne Hückelheim، CC BY-SA 3.0
-- ramadi.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Cpl. Jeremy M. Giacomino, USMC، Public domain
-- stadium.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Florstein (Telegram:WikiPhoto.Space)، CC BY-SA 4.0
-- sulaymaniyah.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Zamand Karim، CC BY-SA 4.0
-- village-road.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Department of Defense. American Forces Information Service. Defense Visual Infor، Public domain
-- water.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، HendrixHammer، CC BY-SA 4.0
-- wheat.jpg — توضيحية: صورة ذات علاقة — المصدر: ويكيميديا كومنز، Dreamy Pixel، CC BY 4.0
+## خرائط ناس+
+- خرائط المحافظات الثلاثون: إعداد ناس+ بحدود محافظات العراق، طبقات ورقية كحلية والمحافظة ذات الشأن مرفوعة بستروك أحمر متوهج.
