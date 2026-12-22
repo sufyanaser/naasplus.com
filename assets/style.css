@@ -590,3 +590,24 @@ header{background:rgba(255,255,255,.92)}
   .video-cap,.reel b{background:rgba(14,27,48,.45);backdrop-filter:blur(10px) saturate(1.25);-webkit-backdrop-filter:blur(10px) saturate(1.25);border:1px solid rgba(255,255,255,.28)}
   .side-index{background:rgba(255,255,255,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.6);border-radius:12px;padding:8px 4px;box-shadow:0 6px 20px rgba(14,27,48,.07)}
 }
+
+/* ===== صناديق صور مدورة الحواف + ظل خلف الصورة عند التمرير ===== */
+:root{--r-img:16px;--r-img-sm:12px;--img-shadow:0 18px 38px -12px rgba(14,27,48,.45),0 8px 16px -8px rgba(14,27,48,.35)}
+.media,.card,.misc-card,.reel,.video-feat,.prog,.empty,.sport-empty,.split>div,.hero>div,.ph,.article-photo img,.article img{border-radius:var(--r-img)}
+.media{overflow:hidden;transition:box-shadow .5s var(--ease),transform .5s var(--ease)}
+.media img{border-radius:inherit}
+/* صورة داخل بطاقة: هامش داخلي حتى يظهر الظل حول الصندوق */
+.card .media,.misc-card .media{margin:8px 8px 0;border-radius:var(--r-img-sm)}
+.card:hover .media,.card:focus-within .media,
+.misc-card:hover .media,.misc-card:focus-within .media,
+.side-story:hover .media,.side-story:focus-within .media,
+.feat:hover .media,.feat:focus-within .media,
+.hero-main:hover .media,.hero-main:focus-within .media,
+.article-photo:hover .media{box-shadow:var(--img-shadow);transform:translateY(-4px)}
+.reel,.video-feat{transition:box-shadow .5s var(--ease),transform .5s var(--ease)}
+.reel:hover,.reel:focus-visible,.video-feat:hover,.video-feat:focus-visible{box-shadow:var(--img-shadow);transform:translateY(-5px)}
+.card:hover,.misc-card:hover{box-shadow:0 20px 40px -14px rgba(14,27,48,.35)}
+@media(prefers-reduced-motion:reduce){
+  .media,.reel,.video-feat{transition:none}
+  .card:hover .media,.misc-card:hover .media,.side-story:hover .media,.feat:hover .media,.hero-main:hover .media,.article-photo:hover .media,.reel:hover,.video-feat:hover{transform:none}
+}
