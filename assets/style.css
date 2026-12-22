@@ -235,3 +235,12 @@ footer .cols{grid-template-columns:2fr 1fr 1fr 1fr}
 .kicker{color:var(--red)}
 footer .cols a{display:block;padding-block:6px;min-height:44px}
 @media (max-width:480px){.hero h1{font-size:clamp(1.5rem,7vw,1.9rem)}}
+
+/* HQ editorial photos (no reel covers) */
+.article-photo{margin:var(--s3) 0}
+.article-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block}
+.photo-credit{font-size:.8rem;color:var(--muted,#5a6472);padding-block:8px;border-bottom:1px solid var(--line);line-height:1.7}
+.photo-credit a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.card img,.hero-main img,.reel img{object-fit:cover}
+img{image-rendering:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
