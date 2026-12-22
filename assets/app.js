@@ -12,7 +12,7 @@ var header=document.querySelector("header");
 function onScroll(){
   var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
   bar.style.transform="scaleX("+(max>0?(h.scrollTop/max):0)+")";
-  if(header)header.classList.toggle("scrolled",h.scrollTop>80);
+  if(header)header.classList.toggle("scrolled",h.scrollTop>40);
   top.classList.toggle("show",h.scrollTop>600);
 }
 window.addEventListener("scroll",onScroll,{passive:true});onScroll();
@@ -30,14 +30,16 @@ if(ticker&&!ticker.querySelector(".track")){
 var pauseBtn=document.querySelector(".ticker-pause");
 if(pauseBtn)pauseBtn.addEventListener("click",function(){var t=document.querySelector(".ticker");var p=t.classList.toggle("paused");pauseBtn.setAttribute("aria-pressed",p);pauseBtn.textContent=p?"تشغيل الشريط":"إيقاف الشريط"});
 /* reveal on scroll with stagger */
-var targets=document.querySelectorAll(".card,.sec,.split>div,.hero-main,.reel,.stat,.article>*");
-targets.forEach(function(el,i){el.classList.add("reveal");el.style.transitionDelay=((i%6)*70)+"ms"});
+var targets=document.querySelectorAll(".rv,.card,.split>div,.reel,.stat,.article>*");
+targets.forEach(function(el){el.classList.add("rv");
+  var sibs=el.parentElement?[].slice.call(el.parentElement.children).filter(function(c){return c.classList.contains("rv")}):[];
+  el.style.setProperty("--d",(Math.max(sibs.indexOf(el),0)%6)*110+"ms")});
 if(reduced||!("IntersectionObserver" in window)){
   targets.forEach(function(el){el.classList.add("in")});
 }else{
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}});
-  },{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+  },{threshold:.08,rootMargin:"0px 0px -30px 0px"});
   targets.forEach(function(el){io.observe(el)});
 }
 /* animated counters */
