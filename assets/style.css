@@ -852,3 +852,76 @@ a.card h3{margin-inline:0}
 @media(min-width:1101px){
   .latest-col{justify-content:space-between}
 }
+
+/* ============================================================
+   MOTION IDENTITY — Energetic/Premium news (motion-design skill)
+   Signature easing: ease-out-expo-ish. Durations: 140/320/560ms.
+   Entrance: rise 18px + fade + settle. Layers: primary content,
+   secondary shadow/icon, ambient glow drift. Reduced-motion off.
+   ============================================================ */
+:root{
+  --ease-sig:cubic-bezier(.16,1,.3,1);
+  --ease-exit:cubic-bezier(.5,0,.75,0);
+  --d-quick:140ms;--d-std:320ms;--d-slow:560ms;
+}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vt-out var(--d-quick) var(--ease-exit) both}
+::view-transition-new(root){animation:vt-in var(--d-std) var(--ease-sig) both}
+@keyframes vt-out{to{opacity:0;transform:translateY(-8px)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(14px)}}
+
+/* hero choreography: primary centre, secondary sides, ambient ticker.
+   Standard stagger 70ms, total budget <500ms */
+@keyframes nas-rise{from{opacity:0;transform:translateY(20px) scale(.995)}to{opacity:1;transform:none}}
+.hero-center{animation:nas-rise var(--d-slow) var(--ease-sig) both}
+.hero-side{animation:nas-rise var(--d-slow) var(--ease-sig) 90ms both}
+.hero-side:last-child{animation-delay:160ms}
+.hero-thumbs>*{animation:nas-rise var(--d-std) var(--ease-sig) both}
+.hero-thumbs>*:nth-child(1){animation-delay:200ms}
+.hero-thumbs>*:nth-child(2){animation-delay:260ms}
+.hero-thumbs>*:nth-child(3){animation-delay:320ms}
+.hero-text li{animation:nas-rise var(--d-std) var(--ease-sig) both}
+.hero-text li:nth-child(1){animation-delay:240ms}
+.hero-text li:nth-child(2){animation-delay:300ms}
+.hero-text li:nth-child(3){animation-delay:360ms}
+.hero-text li:nth-child(4){animation-delay:420ms}
+header.site{animation:nas-rise var(--d-std) var(--ease-sig) both}
+.ticker{animation:nas-rise var(--d-std) var(--ease-sig) 60ms both}
+/* ambient: slow glow drift behind dark sections, counter-motion */
+.dark-sec,footer{background-size:auto,140% 140%,auto;animation:nas-ambient 14s ease-in-out infinite alternate}
+@keyframes nas-ambient{from{background-position:0 0,90% -80px,0 0}to{background-position:0 0,70% -40px,0 0}}
+/* breaking pill urgency: sharp pulse, secondary dot */
+.ticker b{animation:nas-urgent 2.2s ease-in-out infinite}
+@keyframes nas-urgent{0%,100%{box-shadow:0 0 0 0 rgba(217,31,59,.45)}50%{box-shadow:0 0 0 7px rgba(217,31,59,0)}}
+
+/* scroll reveal: once, transform+opacity only, stagger via --i */
+.rv{opacity:0;transform:translateY(22px)}
+.rv.in{opacity:1;transform:none;transition:opacity var(--d-slow) var(--ease-sig),transform var(--d-slow) var(--ease-sig);transition-delay:calc(var(--i,0)*60ms)}
+.sec-head.rv{transform:translateY(14px)}
+.sec-head .dot,.sec-head h2:before{transition:transform var(--d-std) var(--ease-sig)}
+.sec-head.in h2:before{transform:scale(1.35)}
+
+/* secondary layer on hover: kicker dot + meta slide, image settle */
+.card .kicker:before,.feat .kicker:before{transition:transform var(--d-std) var(--ease-sig)}
+.card:hover .kicker:before,.feat:hover .kicker:before{transform:scale(1.6)}
+.card .meta,.feat .meta{transition:transform var(--d-std) var(--ease-sig),color var(--d-quick)}
+.card:hover .meta,.feat:hover .meta{transform:translateX(-4px);color:var(--red)}
+/* press feedback: anticipation squash then settle */
+a:active,button:active{transform:translateY(1px) scale(.97);transition-duration:var(--d-quick)}
+/* feed list swap: quick cascade */
+.feed-list li{animation:nas-rise var(--d-std) var(--ease-sig) both}
+.feed-list li:nth-child(2){animation-delay:50ms}
+.feed-list li:nth-child(3){animation-delay:100ms}
+.feed-list li:nth-child(4){animation-delay:150ms}
+.feed-list li:nth-child(5){animation-delay:200ms}
+.feed-list li:nth-child(6){animation-delay:250ms}
+/* ident video */
+.ident{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.ident video{width:100%;height:100%;object-fit:cover;display:block}
+@media(prefers-reduced-motion:reduce){
+  .hero-center,.hero-side,.hero-thumbs>*,.hero-text li,header.site,.ticker,.dark-sec,footer,.ticker b,.feed-list li{animation:none!important}
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+}
+.ident{aspect-ratio:16/6;margin-bottom:26px}
+@media(max-width:760px){.ident{aspect-ratio:16/9}}
